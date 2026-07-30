@@ -9,6 +9,8 @@ $failures = [Collections.Generic.List[string]]::new()
 
 $files = @(Get-ChildItem -LiteralPath $root -Recurse -Force -File | Where-Object {
     $_.FullName -notmatch '[\\/]\.git[\\/]' -and
+    $_.FullName -notmatch '[\\/]release-dist[\\/]' -and
+    $_.FullName -notmatch '[\\/]artifacts[\\/]' -and
     $_.FullName -ne $PSCommandPath
 })
 foreach ($file in $files) {

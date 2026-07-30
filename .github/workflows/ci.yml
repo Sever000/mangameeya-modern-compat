@@ -18,6 +18,9 @@ jobs:
       - name: Test patcher
         shell: pwsh
         run: ./tests/Test-Patcher.ps1
+      - name: Test one-click package
+        shell: pwsh
+        run: ./tests/Test-OneClickPackage.ps1
       - name: Audit repository
         shell: pwsh
         run: ./scripts/Test-RepositorySafety.ps1

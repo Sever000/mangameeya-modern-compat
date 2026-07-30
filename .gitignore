@@ -41,3 +41,6 @@ MangaMeeya.ini
 *.log
 .DS_Store
 Thumbs.db
+
+# Release packages
+release-dist/
