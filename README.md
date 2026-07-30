@@ -7,7 +7,7 @@
 ## 普通用户：下载一键补丁包
 
 1. 打开仓库的 [Releases](https://github.com/Sever000/mangameeya-modern-compat/releases) 页面。
-2. 下载最新的 `MangaMeeya-现代兼容补丁-vX.Y.Z.zip`。
+2. 下载最新的 `MangaMeeya-modern-compat-vX.Y.Z.zip`。
 3. 解压 ZIP，双击 **`一键安装补丁.cmd`**。
 4. 选择你自己的 MangaMeeya 程序目录。
 5. 补丁器会在原目录旁创建新的“兼容版”目录，不会覆盖原目录。

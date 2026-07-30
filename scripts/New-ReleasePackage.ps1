@@ -10,7 +10,8 @@ $outputFull = [IO.Path]::GetFullPath($OutputDirectory)
 New-Item -ItemType Directory -Path $outputFull -Force | Out-Null
 $packageName = "MangaMeeya-现代兼容补丁-v$Version"
 $stage = Join-Path $outputFull $packageName
-$zip = Join-Path $outputFull ($packageName + '.zip')
+$assetBaseName = "MangaMeeya-modern-compat-v$Version"
+$zip = Join-Path $outputFull ($assetBaseName + '.zip')
 $hashFile = $zip + '.sha256'
 foreach ($item in @($stage,$zip,$hashFile)) { if (Test-Path -LiteralPath $item) { Remove-Item -LiteralPath $item -Recurse -Force } }
 New-Item -ItemType Directory -Path $stage -Force | Out-Null
@@ -36,4 +37,4 @@ $manifestLines = Get-ChildItem -LiteralPath $stage -Recurse -File | Sort-Object 
 Compress-Archive -LiteralPath $stage -DestinationPath $zip -CompressionLevel Optimal
 $zipHash=(Get-FileHash -LiteralPath $zip -Algorithm SHA256).Hash.ToLowerInvariant()
 [IO.File]::WriteAllText($hashFile,"$zipHash  $([IO.Path]::GetFileName($zip))`n",[Text.UTF8Encoding]::new($false))
-[pscustomobject]@{Version=$Version;PackageName=$packageName;ZipPath=$zip;ZipSha256=$zipHash;HashFile=$hashFile;StagingDirectory=$stage;FileCount=(Get-ChildItem $stage -Recurse -File).Count}
+[pscustomobject]@{Version=$Version;PackageName=$packageName;AssetBaseName=$assetBaseName;ZipPath=$zip;ZipSha256=$zipHash;HashFile=$hashFile;StagingDirectory=$stage;FileCount=(Get-ChildItem $stage -Recurse -File).Count}
