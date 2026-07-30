@@ -1,0 +1,43 @@
+# Generated output
+artifacts/
+out/
+*.exe
+*.dll
+*.spi
+*.res
+*.obj
+*.pdb
+
+# Third-party packages and archives
+app/
+runtime/
+_upstream/
+backup/
+compat-cache/
+*.zip
+*.7z
+*.rar
+*.lzh
+
+# User data and media
+MangaMeeya.ini
+*.gif
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.avif
+*.heic
+*.pdf
+*.cbz
+*.cbr
+
+# Local and editor files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify PowerShell version
+        shell: pwsh
+        run: $PSVersionTable.PSVersion
+      - name: Test patcher
+        shell: pwsh
+        run: ./tests/Test-Patcher.ps1
+      - name: Audit repository
+        shell: pwsh
+        run: ./scripts/Test-RepositorySafety.ps1
+      - name: Build launcher
+        shell: pwsh
+        run: ./scripts/Build-Launcher.ps1

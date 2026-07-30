@@ -1,0 +1,512 @@
+[
+  {
+    "offset": "0xEAF50",
+    "capacity": 14,
+    "original": "Mark Start/End",
+    "translation": "标记起止"
+  },
+  {
+    "offset": "0xEAF60",
+    "capacity": 18,
+    "original": "Auto view next dir",
+    "translation": "自动下目录"
+  },
+  {
+    "offset": "0xEAF74",
+    "capacity": 18,
+    "original": "Minimize to Tray",
+    "translation": "最小化到托盘"
+  },
+  {
+    "offset": "0xEAF88",
+    "capacity": 15,
+    "original": "Mark/Unmark img",
+    "translation": "标记或取消"
+  },
+  {
+    "offset": "0xEAF98",
+    "capacity": 14,
+    "original": "Open Folder",
+    "translation": "开文件夹"
+  },
+  {
+    "offset": "0xEAFA8",
+    "capacity": 16,
+    "original": "Redraw thumbs",
+    "translation": "刷新缩略图"
+  },
+  {
+    "offset": "0xEAFBC",
+    "capacity": 18,
+    "original": "One level up",
+    "translation": "返回上级目录"
+  },
+  {
+    "offset": "0xEAFD0",
+    "capacity": 18,
+    "original": "Auto Divide (Hor)",
+    "translation": "自动水平分割"
+  },
+  {
+    "offset": "0xEAFE4",
+    "capacity": 18,
+    "original": "Auto Divide (Vert)",
+    "translation": "自动垂直分割"
+  },
+  {
+    "offset": "0xEAFF8",
+    "capacity": 10,
+    "original": "AutoDivide",
+    "translation": "自分割"
+  },
+  {
+    "offset": "0xEB004",
+    "capacity": 12,
+    "original": "Prev. Mark",
+    "translation": "上个标记"
+  },
+  {
+    "offset": "0xEB014",
+    "capacity": 12,
+    "original": "Next Mark",
+    "translation": "下个标记"
+  },
+  {
+    "offset": "0xEB024",
+    "capacity": 18,
+    "original": "Thumbs (ALL files)",
+    "translation": "全部缩略图"
+  },
+  {
+    "offset": "0xEB038",
+    "capacity": 16,
+    "original": "Extra Window",
+    "translation": "附加窗口"
+  },
+  {
+    "offset": "0xEB04C",
+    "capacity": 8,
+    "original": "Contents",
+    "translation": "目录"
+  },
+  {
+    "offset": "0xEB058",
+    "capacity": 9,
+    "original": "Bookshelf",
+    "translation": "书架"
+  },
+  {
+    "offset": "0xEB064",
+    "capacity": 22,
+    "original": "Scroll up and turn <-",
+    "translation": "向上滚动并翻页"
+  },
+  {
+    "offset": "0xEB07C",
+    "capacity": 8,
+    "original": "Options",
+    "translation": "设置"
+  },
+  {
+    "offset": "0xEB088",
+    "capacity": 22,
+    "original": "Scroll down and turn->",
+    "translation": "向下滚动并翻页"
+  },
+  {
+    "offset": "0xEB0A0",
+    "capacity": 20,
+    "original": "Add blank On/Off",
+    "translation": "切换空白页"
+  },
+  {
+    "offset": "0xEB0B8",
+    "capacity": 16,
+    "original": "Maximize Window",
+    "translation": "最大化窗口"
+  },
+  {
+    "offset": "0xEB0CC",
+    "capacity": 16,
+    "original": "Minimize Window",
+    "translation": "最小化窗口"
+  },
+  {
+    "offset": "0xEB0E0",
+    "capacity": 4,
+    "original": "Stop",
+    "translation": "停"
+  },
+  {
+    "offset": "0xEB1E4",
+    "capacity": 24,
+    "original": "Thumbnails (Custom)",
+    "translation": "自定义缩略图"
+  },
+  {
+    "offset": "0xEB200",
+    "capacity": 11,
+    "original": "Stop/Revrs.",
+    "translation": "停/反向"
+  },
+  {
+    "offset": "0xEB20C",
+    "capacity": 11,
+    "original": "Slideshow<",
+    "translation": "反幻灯"
+  },
+  {
+    "offset": "0xEB218",
+    "capacity": 9,
+    "original": "Stop Slds",
+    "translation": "停幻灯"
+  },
+  {
+    "offset": "0xEB224",
+    "capacity": 10,
+    "original": "Slideshow>",
+    "translation": "正幻灯"
+  },
+  {
+    "offset": "0xEB230",
+    "capacity": 10,
+    "original": "No Repeat",
+    "translation": "不重复"
+  },
+  {
+    "offset": "0xEB23C",
+    "capacity": 8,
+    "original": "Repeat",
+    "translation": "重复"
+  },
+  {
+    "offset": "0xEB248",
+    "capacity": 24,
+    "original": "Downscale-Resing Only",
+    "translation": "仅缩小尺寸"
+  },
+  {
+    "offset": "0xEB264",
+    "capacity": 16,
+    "original": "Fit Hight/Vert.",
+    "translation": "适合高度"
+  },
+  {
+    "offset": "0xEB39C",
+    "capacity": 22,
+    "original": "Swap Left&Right images",
+    "translation": "交换左右图片"
+  },
+  {
+    "offset": "0xEB3B4",
+    "capacity": 24,
+    "original": "Swap L&R Mouse Buttons",
+    "translation": "交换鼠标左右键"
+  },
+  {
+    "offset": "0xEB3D0",
+    "capacity": 16,
+    "original": "Add a Bookmark",
+    "translation": "添加书签"
+  },
+  {
+    "offset": "0xEB3E4",
+    "capacity": 14,
+    "original": "Move to Marker",
+    "translation": "转到标记"
+  },
+  {
+    "offset": "0xEB3F4",
+    "capacity": 10,
+    "original": "Set Marker",
+    "translation": "设标记"
+  },
+  {
+    "offset": "0xEB400",
+    "capacity": 24,
+    "original": "Show Bookmark Sidebar",
+    "translation": "显示书签侧栏"
+  },
+  {
+    "offset": "0xEB41C",
+    "capacity": 22,
+    "original": "Go to prev. subfolder",
+    "translation": "上个子文件夹"
+  },
+  {
+    "offset": "0xEB434",
+    "capacity": 22,
+    "original": "Go to next subfolder",
+    "translation": "下个子文件夹"
+  },
+  {
+    "offset": "0xEB44C",
+    "capacity": 18,
+    "original": "Go to prev. folder",
+    "translation": "上个文件夹"
+  },
+  {
+    "offset": "0xEB460",
+    "capacity": 18,
+    "original": "Go to next folder",
+    "translation": "下个文件夹"
+  },
+  {
+    "offset": "0xEB474",
+    "capacity": 18,
+    "original": "Foldertree sidebar",
+    "translation": "文件夹树侧栏"
+  },
+  {
+    "offset": "0xEB488",
+    "capacity": 20,
+    "original": "Fit window to image",
+    "translation": "窗口适合图片"
+  },
+  {
+    "offset": "0xEB4A0",
+    "capacity": 12,
+    "original": "Show info",
+    "translation": "显示信息"
+  },
+  {
+    "offset": "0xEB4B0",
+    "capacity": 4,
+    "original": "Exit",
+    "translation": "退"
+  },
+  {
+    "offset": "0xEB4B8",
+    "capacity": 10,
+    "original": "Page Setup",
+    "translation": "页设置"
+  },
+  {
+    "offset": "0xEB4C4",
+    "capacity": 4,
+    "original": "Prnt",
+    "translation": "印"
+  },
+  {
+    "offset": "0xEB4CC",
+    "capacity": 22,
+    "original": "Copy to clipboard",
+    "translation": "复制到剪贴板"
+  },
+  {
+    "offset": "0xEB4E4",
+    "capacity": 26,
+    "original": "Paste from clipboard",
+    "translation": "从剪贴板粘贴"
+  },
+  {
+    "offset": "0xEB500",
+    "capacity": 4,
+    "original": "Save",
+    "translation": "存"
+  },
+  {
+    "offset": "0xEB508",
+    "capacity": 14,
+    "original": "Open File",
+    "translation": "打开文件"
+  },
+  {
+    "offset": "0xEB650",
+    "capacity": 16,
+    "original": "Thumb DOWN",
+    "translation": "缩略图下移"
+  },
+  {
+    "offset": "0xEB664",
+    "capacity": 16,
+    "original": "Thumb RIGHT",
+    "translation": "缩略图右移"
+  },
+  {
+    "offset": "0xEB678",
+    "capacity": 16,
+    "original": "Thumb UP",
+    "translation": "缩略图上移"
+  },
+  {
+    "offset": "0xEB68C",
+    "capacity": 16,
+    "original": "Thumb LEFT",
+    "translation": "缩略图左移"
+  },
+  {
+    "offset": "0xEB6A0",
+    "capacity": 20,
+    "original": "Hide Thumbnails",
+    "translation": "隐藏缩略图"
+  },
+  {
+    "offset": "0xEB6B8",
+    "capacity": 14,
+    "original": "View a thumb.",
+    "translation": "看缩略图"
+  },
+  {
+    "offset": "0xEB6C8",
+    "capacity": 19,
+    "original": "Show thumbs (8col.)",
+    "translation": "显示8列缩略图"
+  },
+  {
+    "offset": "0xEB6DC",
+    "capacity": 22,
+    "original": "Show thumbs (all-in-1)",
+    "translation": "单屏显示缩略图"
+  },
+  {
+    "offset": "0xEB6F4",
+    "capacity": 14,
+    "original": "Lupe's Zoom -",
+    "translation": "镜头缩小"
+  },
+  {
+    "offset": "0xEB704",
+    "capacity": 14,
+    "original": "Lupe's Zoom +",
+    "translation": "镜头放大"
+  },
+  {
+    "offset": "0xEB714",
+    "capacity": 14,
+    "original": "Lupe Radius -",
+    "translation": "半径减"
+  },
+  {
+    "offset": "0xEB724",
+    "capacity": 14,
+    "original": "Lupe Radius +",
+    "translation": "半径加"
+  },
+  {
+    "offset": "0xEB734",
+    "capacity": 14,
+    "original": "Lupe Tool",
+    "translation": "放大镜"
+  },
+  {
+    "offset": "0xEB744",
+    "capacity": 12,
+    "original": "Custom Scale",
+    "translation": "自定缩放"
+  },
+  {
+    "offset": "0xEB754",
+    "capacity": 16,
+    "original": "Orig. 100% Size",
+    "translation": "原始100%"
+  },
+  {
+    "offset": "0xEB768",
+    "capacity": 13,
+    "original": "Fit to Window",
+    "translation": "适合窗口"
+  },
+  {
+    "offset": "0xEB784",
+    "capacity": 20,
+    "original": "Fit Width/Horizont.",
+    "translation": "适合宽度"
+  },
+  {
+    "offset": "0xEB79C",
+    "capacity": 12,
+    "original": "Show Center",
+    "translation": "显示中心"
+  },
+  {
+    "offset": "0xEB7AC",
+    "capacity": 10,
+    "original": "Fullscreen",
+    "translation": "全屏"
+  },
+  {
+    "offset": "0xEB7C4",
+    "capacity": 40,
+    "original": "Resize Mangameeya window to fit an image",
+    "translation": "调整窗口以适合图片"
+  },
+  {
+    "offset": "0xEB800",
+    "capacity": 12,
+    "original": "Scroll Down",
+    "translation": "向下滚动"
+  },
+  {
+    "offset": "0xEB810",
+    "capacity": 12,
+    "original": "Scroll Right",
+    "translation": "向右滚动"
+  },
+  {
+    "offset": "0xEB820",
+    "capacity": 12,
+    "original": "Scroll Up",
+    "translation": "向上滚动"
+  },
+  {
+    "offset": "0xEB830",
+    "capacity": 12,
+    "original": "Scroll Left",
+    "translation": "向左滚动"
+  },
+  {
+    "offset": "0xEB840",
+    "capacity": 15,
+    "original": "1-2 Page Mode",
+    "translation": "单双页模式"
+  },
+  {
+    "offset": "0xEB850",
+    "capacity": 14,
+    "original": "Show Files",
+    "translation": "显示文件"
+  },
+  {
+    "offset": "0xEB860",
+    "capacity": 12,
+    "original": "Jump To...",
+    "translation": "跳转到"
+  },
+  {
+    "offset": "0xEB870",
+    "capacity": 12,
+    "original": "Jump to 1st",
+    "translation": "跳到首页"
+  },
+  {
+    "offset": "0xEB880",
+    "capacity": 12,
+    "original": "Jump to End",
+    "translation": "跳到末页"
+  },
+  {
+    "offset": "0xEB890",
+    "capacity": 18,
+    "original": "Jump Backward2",
+    "translation": "向后跳转二级"
+  },
+  {
+    "offset": "0xEB8A4",
+    "capacity": 18,
+    "original": "Jump Forwards2",
+    "translation": "向前跳转二级"
+  },
+  {
+    "offset": "0xEB8B8",
+    "capacity": 14,
+    "original": "Jump Backward1",
+    "translation": "向后跳转"
+  },
+  {
+    "offset": "0xEB8C8",
+    "capacity": 14,
+    "original": "Jump Forwards1",
+    "translation": "向前跳转"
+  }
+]

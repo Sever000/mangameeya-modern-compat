@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "name": "MangaMeeya 7.4 original executable",
+      "sha256": "4F4A6132D255FED2DDC95B6F7D7A38407357CE6CFAEEEBF3E78BB2C65CC61ADF",
+      "size": 1155072,
+      "patchedSha256": "1ECA0CE52643AEA4BDFCAC5C95DC98F6914DB97023558749EAD4B05DFAB57A20"
+    },
+    {
+      "name": "MangaMeeya 7.4 resource/DPI compatibility baseline",
+      "sha256": "8CC4B35887ABE018AAE5857C69196151406FACE6CB6C57A25F8BE4940EC5017F",
+      "size": 1343488,
+      "patchedSha256": "FFB5BE56D3E4CF661A5334129F476071A4B9AC0F7260078D193A4583E587CC08"
+    }
+  ]
+}
